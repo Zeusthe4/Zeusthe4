@@ -36,7 +36,7 @@ Design documents with requirements, assumptions, migration plans, security and c
 
 ## Google Cloud Skills Boost labs
 
-Hands-on challenge labs completed on Google Cloud Skills Boost as part of **Cloud Architecture: Design, Implement, and Manage**, plus an infrastructure as code lab.
+Hands-on challenge labs completed on Google Cloud Skills Boost as part of **Cloud Architecture: Design, Implement, and Manage**.
 
 | Lab | Skills practiced |
 |---|---|
