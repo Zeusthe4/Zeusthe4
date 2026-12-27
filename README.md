@@ -14,7 +14,7 @@ I design and build on Google Cloud. My focus is secure foundations, infrastructu
 
 ## Hands-on projects
 
-Every project here was built and tested, and each README includes evidence and what went wrong along the way.
+Every project was built and tested in a live environment. Each README includes screenshots, design decisions, and a troubleshooting log showing how I diagnosed and fixed real issues.
 
 | Project | What it shows | Key services |
 |---|---|---|
@@ -45,7 +45,7 @@ Hands-on challenge labs completed on Google Cloud Skills Boost as part of **Clou
 | Build and Deploy a Docker Image to a Kubernetes Cluster: Challenge Lab | Docker, container images, GKE, kubectl deployments and services |
 | Scale Out and Update a Containerized Application on a Kubernetes Cluster: Challenge Lab | GKE, scaling deployments, rolling updates, kubectl |
 | Infrastructure as Code with Terraform | Terraform configuration, infrastructure as code workflow |
-| Migrate Existing Prometheus Monitoring Workloads to Google Cloud |
+| Migrate Existing Prometheus Monitoring Workloads to Google Cloud | Managed Service for Prometheus, self-deployed metrics collection, GKE, Prometheus metrics, Grafana data sources and dashboards |
 
 ## How the projects fit together
 
@@ -79,25 +79,22 @@ flowchart LR
 
 ## Skills
 
-**Google Cloud:** Resource Manager, IAM, Org Policy, Compute Engine, Google Kubernetes Engine, Shared VPC, Cloud NAT, Cloud Run, Cloud Build, Artifact Registry, Pub/Sub, BigQuery, Cloud Monitoring, Cloud Logging, Cloud KMS, Secret Manager, VPC Service Controls
+**Google Cloud:** Resource Manager, IAM, Org Policy, Compute Engine, Google Kubernetes Engine, Shared VPC, Cloud NAT, Cloud Run, Cloud Build, Artifact Registry, Pub/Sub, BigQuery, Cloud Monitoring, Cloud Logging, Managed Service for Prometheus, Cloud KMS, Secret Manager, VPC Service Controls
 
 **Infrastructure as code:** Terraform
 
-**Containers:** Docker, Kubernetes (kubectl, deployments, scaling, rolling updates)
+**Containers and Kubernetes:** Docker, Kubernetes (kubectl, deployments, scaling, rolling updates)
 
-**Practices:** CI/CD, SRE (SLOs, alerting, runbooks), least-privilege IAM, network segmentation, secure remote access with bastion hosts, encryption key management, cost optimization
+**Monitoring and observability:** Cloud Monitoring, Prometheus, Grafana, SLOs and error budgets, alerting, runbooks
 
-**Tools:** gcloud, bq, Docker, kubectl, Git, Bash, SQL
+**Practices:** CI/CD, SRE, least-privilege IAM, network segmentation, secure remote access with bastion hosts, encryption key management, monitoring migration (managed vs self-managed collection), cost optimization
 
-## What I'm working on next
+**Tools:** gcloud, bq, Docker, kubectl, Terraform, Git, Bash, SQL
 
-- Moving the observability, networking, and security projects into Terraform
-- Extending the landing zone guardrails to the shared services folder
-- Adding more architecture case studies
 
 ## Connect
 
-- LinkedIn: <your LinkedIn URL>
-- Email: <your email>
+- LinkedIn: [www.linkedin.com/in/brandon-mitchell-a4704178/](https://www.linkedin.com/in/brandon-mitchell-a4704178/)
+
 
 *Last updated December 2026*
