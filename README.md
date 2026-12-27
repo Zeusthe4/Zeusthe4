@@ -1,16 +1,103 @@
-## Hi there 👋
+# Hi, I'm Brandon Mitchell
 
-<!--
-**Zeusthe4/Zeusthe4** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Google Cloud Certified Professional Cloud Architect** | **Associate Cloud Engineer**
 
-Here are some ideas to get you started:
+I design and build on Google Cloud. My focus is secure foundations, infrastructure as code, delivery pipelines, observability, data, networking, and security. Each project below was deployed and tested in a real environment and documented step by step, with screenshots, design decisions, a troubleshooting log of the problems I hit, and a teardown script. I also write architecture case studies to practice the design reasoning that architects use, such as requirements, assumptions, trade-offs, and migration planning.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Certifications
+
+| Certification | Status |
+|---|---|
+| Google Cloud Professional Cloud Architect | Completed |
+| Google Cloud Associate Cloud Engineer | Completed |
+
+## Hands-on projects
+
+Every project here was built and tested, and each README includes evidence and what went wrong along the way.
+
+| Project | What it shows | Key services |
+|---|---|---|
+| [gcp-landing-zone-terraform](https://github.com/<your-username>/gcp-landing-zone-terraform) | A resource hierarchy, folder-level org policy guardrails, and remote state, all as code | Resource Manager, Org Policy, Terraform, Cloud Storage |
+| [gcp-cicd-pipeline](https://github.com/<your-username>/gcp-cicd-pipeline) | A least-privilege build and deploy pipeline with no stored keys, plus rollback by traffic shift | Cloud Build, Artifact Registry, Cloud Run, IAM |
+| [gcp-observability-sre](https://github.com/<your-username>/gcp-observability-sre) | An SLO with an error budget, burn-rate alerts, a dashboard, and a runbook, tested by causing real incidents | Cloud Monitoring, Cloud Logging, Cloud Run |
+| [gcp-streaming-data-pipeline](https://github.com/<your-username>/gcp-streaming-data-pipeline) | Serverless streaming ingestion with partitioned tables, dead-lettering, and query cost controls | Pub/Sub, BigQuery |
+| [gcp-shared-vpc-networking](https://github.com/<your-username>/gcp-shared-vpc-networking) | Shared VPC with tiered subnets, private egress, one-way segmentation, and firewall logging, each proven by a test | Shared VPC, Cloud NAT, IAP, VPC firewall |
+| [gcp-security-and-compliance](https://github.com/<your-username>/gcp-security-and-compliance) | Customer-managed encryption keys, least-privilege secrets, audit logging, and a VPC Service Controls perimeter | Cloud KMS, Secret Manager, Org Policy, VPC Service Controls |
+
+## Architecture case studies
+
+Design documents with requirements, assumptions, migration plans, security and cost analysis, and a record of each decision and the alternatives I weighed. These are paper designs, not deployments.
+
+| Case study | Scenario |
+|---|---|
+| [gcp-migration-case-study](https://github.com/<your-username>/gcp-migration-case-study) | Hybrid migration and generative AI design for Altostrat Media, one of the official exam case studies |
+| [gcp-regulated-modernization-case-study](https://github.com/<your-username>/gcp-regulated-modernization-case-study) | A fictional regional credit union that modernizes around its core banking system, with real-time fraud scoring, AI governance, and an exit plan |
+
+## Google Cloud Skills Boost labs
+
+Hands-on challenge labs completed on Google Cloud Skills Boost as part of **Cloud Architecture: Design, Implement, and Manage**, plus an infrastructure as code lab.
+
+| Lab | Skills practiced |
+|---|---|
+| Deploy a Compute Instance with a Remote Startup Script: Challenge Lab | Compute Engine, startup scripts, instance metadata, Cloud Storage |
+| Configure Secure RDP using a Windows Bastion Host: Challenge Lab | Windows Server on Compute Engine, bastion host pattern, VPC firewall rules, private networking |
+| Build and Deploy a Docker Image to a Kubernetes Cluster: Challenge Lab | Docker, container images, GKE, kubectl deployments and services |
+| Scale Out and Update a Containerized Application on a Kubernetes Cluster: Challenge Lab | GKE, scaling deployments, rolling updates, kubectl |
+| Infrastructure as Code with Terraform | Terraform configuration, infrastructure as code workflow |
+
+Skills Boost profile: <your public profile URL>
+
+## How the projects fit together
+
+```mermaid
+flowchart LR
+  LZ["Landing zone: hierarchy and guardrails"]
+  CI["CI/CD pipeline"]
+  OB["Observability and SRE"]
+  DA["Streaming data pipeline"]
+  NW["Shared VPC networking"]
+  SE["Security and compliance"]
+  CS["Architecture case studies"]
+
+  LZ --> CI
+  LZ --> OB
+  LZ --> DA
+  LZ --> NW
+  LZ --> SE
+  CI --> OB
+  CS -.->|"design reasoning"| LZ
+```
+
+## How I approach architecture
+
+- **Least privilege first.** Dedicated service accounts, narrowly scoped roles, and no stored keys.
+- **Guardrails as code.** Policies and hierarchy defined in files that can be reviewed, not clicked together.
+- **Prove it works.** Alerts are tested by causing incidents, segmentation by blocked connections, and encryption by disabling the key.
+- **Design for cost.** Scale-to-zero services, partition expiration, required query filters, and a teardown for everything.
+- **Write down the tradeoffs.** Each project explains why one service was chosen over its alternatives, and when I would revisit the decision.
+- **Keep an honest record.** Each README lists the real errors I ran into and how I fixed them.
+
+## Skills
+
+**Google Cloud:** Resource Manager, IAM, Org Policy, Compute Engine, Google Kubernetes Engine, Shared VPC, Cloud NAT, Cloud Run, Cloud Build, Artifact Registry, Pub/Sub, BigQuery, Cloud Monitoring, Cloud Logging, Cloud KMS, Secret Manager, VPC Service Controls
+
+**Infrastructure as code:** Terraform
+
+**Containers:** Docker, Kubernetes (kubectl, deployments, scaling, rolling updates)
+
+**Practices:** CI/CD, SRE (SLOs, alerting, runbooks), least-privilege IAM, network segmentation, secure remote access with bastion hosts, encryption key management, cost optimization
+
+**Tools:** gcloud, bq, Docker, kubectl, Git, Bash, SQL
+
+## What I'm working on next
+
+- Moving the observability, networking, and security projects into Terraform
+- Extending the landing zone guardrails to the shared services folder
+- Adding more architecture case studies
+
+## Connect
+
+- LinkedIn: <your LinkedIn URL>
+- Email: <your email>
+
+*Last updated December 2026*
