@@ -45,7 +45,7 @@ Hands-on challenge labs completed on Google Cloud Skills Boost as part of **Clou
 | Build and Deploy a Docker Image to a Kubernetes Cluster: Challenge Lab | Docker, container images, GKE, kubectl deployments and services |
 | Scale Out and Update a Containerized Application on a Kubernetes Cluster: Challenge Lab | GKE, scaling deployments, rolling updates, kubectl |
 | Infrastructure as Code with Terraform | Terraform configuration, infrastructure as code workflow |
-| 
+| Migrate Existing Prometheus Monitoring Workloads to Google Cloud |
 
 ## How the projects fit together
 
