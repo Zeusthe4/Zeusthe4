@@ -1,6 +1,6 @@
 # Hi, I'm Brandon Mitchell
 
-**Google Cloud Certified Professional Cloud Architect** | **Associate Cloud Engineer**
+**Google Cloud Certified Professional Cloud Architect** | **Associate Cloud Engineer** | **Associate Workspace Administrator** | 
 
 I design and build on Google Cloud. My focus is secure foundations, infrastructure as code, delivery pipelines, observability, data, networking, and security. Each project below was deployed and tested in a real environment and documented step by step, with screenshots, design decisions, a troubleshooting log of the problems I hit, and a teardown script. I also write architecture case studies to practice the design reasoning that architects use, such as requirements, assumptions, trade-offs, and migration planning.
 
@@ -10,6 +10,7 @@ I design and build on Google Cloud. My focus is secure foundations, infrastructu
 |---|---|
 | Google Cloud Professional Cloud Architect | Completed |
 | Google Cloud Associate Cloud Engineer | Completed |
+| Google Workspace Administrator | Completed |
 
 ## Hands-on projects
 
