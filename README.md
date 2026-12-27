@@ -18,12 +18,12 @@ Every project was built and tested in a live environment. Each README includes s
 
 | Project | What it shows | Key services |
 |---|---|---|
-| [gcp-landing-zone-terraform](https://github.com/<your-username>/gcp-landing-zone-terraform) | A resource hierarchy, folder-level org policy guardrails, and remote state, all as code | Resource Manager, Org Policy, Terraform, Cloud Storage |
-| [gcp-cicd-pipeline](https://github.com/<your-username>/gcp-cicd-pipeline) | A least-privilege build and deploy pipeline with no stored keys, plus rollback by traffic shift | Cloud Build, Artifact Registry, Cloud Run, IAM |
-| [gcp-observability-sre](https://github.com/<your-username>/gcp-observability-sre) | An SLO with an error budget, burn-rate alerts, a dashboard, and a runbook, tested by causing real incidents | Cloud Monitoring, Cloud Logging, Cloud Run |
-| [gcp-streaming-data-pipeline](https://github.com/<your-username>/gcp-streaming-data-pipeline) | Serverless streaming ingestion with partitioned tables, dead-lettering, and query cost controls | Pub/Sub, BigQuery |
-| [gcp-shared-vpc-networking](https://github.com/<your-username>/gcp-shared-vpc-networking) | Shared VPC with tiered subnets, private egress, one-way segmentation, and firewall logging, each proven by a test | Shared VPC, Cloud NAT, IAP, VPC firewall |
-| [gcp-security-and-compliance](https://github.com/<your-username>/gcp-security-and-compliance) | Customer-managed encryption keys, least-privilege secrets, audit logging, and a VPC Service Controls perimeter | Cloud KMS, Secret Manager, Org Policy, VPC Service Controls |
+| [gcp-landing-zone-terraform](https://github.com/Zeusthe4/gcp-landing-zone-terraform) | A resource hierarchy, folder-level org policy guardrails, and remote state, all as code | Resource Manager, Org Policy, Terraform, Cloud Storage |
+| [gcp-cicd-pipeline](https://github.com/Zeusthe4/gcp-cicd-pipeline) | A least-privilege build and deploy pipeline with no stored keys, plus rollback by traffic shift | Cloud Build, Artifact Registry, Cloud Run, IAM |
+| [gcp-observability-sre](https://github.com/Zeusthe4/gcp-observability-sre) | An SLO with an error budget, burn-rate alerts, a dashboard, and a runbook, tested by causing real incidents | Cloud Monitoring, Cloud Logging, Cloud Run |
+| [gcp-streaming-data-pipeline](https://github.com/Zeusthe4/gcp-streaming-data-pipeline) | Serverless streaming ingestion with partitioned tables, dead-lettering, and query cost controls | Pub/Sub, BigQuery |
+| [gcp-shared-vpc-networking](https://github.com/Zeusthe4/gcp-shared-vpc-networking) | Shared VPC with tiered subnets, private egress, one-way segmentation, and firewall logging, each proven by a test | Shared VPC, Cloud NAT, IAP, VPC firewall |
+| [gcp-security-and-compliance](https://github.com/Zeusthe4/gcp-security-compliance) | Customer-managed encryption keys, least-privilege secrets, audit logging, and a VPC Service Controls perimeter | Cloud KMS, Secret Manager, Org Policy, VPC Service Controls |
 
 ## Architecture case studies
 
@@ -32,7 +32,7 @@ Design documents with requirements, assumptions, migration plans, security and c
 | Case study | Scenario |
 |---|---|
 | [gcp-migration-case-study](https://github.com/<your-username>/gcp-migration-case-study) | Hybrid migration and generative AI design for Altostrat Media, one of the official exam case studies |
-| [gcp-regulated-modernization-case-study](https://github.com/<your-username>/gcp-regulated-modernization-case-study) | A fictional regional credit union that modernizes around its core banking system, with real-time fraud scoring, AI governance, and an exit plan |
+| [gcp-regulated-modernization-case-study](https://github.com/Zeusthe4/gcp-regulated-modernization-case-study) | A fictional regional credit union that modernizes around its core banking system, with real-time fraud scoring, AI governance, and an exit plan |
 
 ## Google Cloud Skills Boost labs
 
