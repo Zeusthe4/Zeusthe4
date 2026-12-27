@@ -8,9 +8,9 @@ I design and build on Google Cloud. My focus is secure foundations, infrastructu
 
 | Certification | Status |
 |---|---|
-| [Google Cloud Professional Cloud Architect] | Completed |
-| [Google Cloud Associate Cloud Engineer](https://www.credly.com/badges/ec56e34c-4be4-40b8-a043-6f3463136ab7) | Completed |
-| [Associate Google Workspace Administrator](https://www.credly.com/badges/6a44df46-f560-40a5-a86b-d76997be8f17/public_url) | Completed |
+| [Google Cloud Professional Cloud Architect] | **Completed** |
+| [Google Cloud Associate Cloud Engineer](https://www.credly.com/badges/ec56e34c-4be4-40b8-a043-6f3463136ab7) | **Completed** |
+| [Associate Google Workspace Administrator](https://www.credly.com/badges/6a44df46-f560-40a5-a86b-d76997be8f17/public_url) | **Completed** |
 
 ## Hands-on projects
 
