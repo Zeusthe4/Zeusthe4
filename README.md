@@ -40,12 +40,12 @@ Hands-on challenge labs completed on Google Cloud Skills Boost as part of **Clou
 
 | Lab | Skills practiced |
 |---|---|
-| Deploy a Compute Instance with a Remote Startup Script: Challenge Lab | Compute Engine, startup scripts, instance metadata, Cloud Storage |
-| Configure Secure RDP using a Windows Bastion Host: Challenge Lab | Windows Server on Compute Engine, bastion host pattern, VPC firewall rules, private networking |
-| Build and Deploy a Docker Image to a Kubernetes Cluster: Challenge Lab | Docker, container images, GKE, kubectl deployments and services |
-| Scale Out and Update a Containerized Application on a Kubernetes Cluster: Challenge Lab | GKE, scaling deployments, rolling updates, kubectl |
-| Infrastructure as Code with Terraform | Terraform configuration, infrastructure as code workflow |
-| Migrate Existing Prometheus Monitoring Workloads to Google Cloud | Managed Service for Prometheus, self-deployed metrics collection, GKE, Prometheus metrics, Grafana data sources and dashboards |
+| [Deploy a Compute Instance with a Remote Startup Script: Challenge Lab](https://github.com/Zeusthe4/gcpl-compute-remote-startup-script) | Compute Engine, startup scripts, instance metadata, Cloud Storage |
+| [Configure Secure RDP using a Windows Bastion Host: Challenge Lab](https://github.com/Zeusthe4/gcpl-secure-rdp-bastion-host) | Windows Server on Compute Engine, bastion host pattern, VPC firewall rules, private networking |
+| [Build and Deploy a Docker Image to a Kubernetes Cluster: Challenge Lab](https://github.com/Zeusthe4/gcpl-build-deploy-docker-kubectl) | Docker, container images, GKE, kubectl deployments and services |
+| [Scale Out and Update a Containerized Application on a Kubernetes Cluster: Challenge Lab](https://github.com/Zeusthe4/gcpl-scale-and-update-echo-app) | GKE, scaling deployments, rolling updates, kubectl |
+| [Infrastructure as Code with Terraform](https://github.com/Zeusthe4/gcpl-terraform-iac) | Terraform configuration, infrastructure as code workflow |
+| [Migrate Existing Prometheus Monitoring Workloads to Google Cloud](https://github.com/Zeusthe4/gcpl-prometheus-migration) | Managed Service for Prometheus, self-deployed metrics collection, GKE, Prometheus metrics, Grafana data sources and dashboards |
 
 ## How the projects fit together
 
