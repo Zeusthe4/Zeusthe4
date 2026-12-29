@@ -14,6 +14,10 @@ I design and build on Google Cloud. My focus is secure foundations, infrastructu
 
 ## Hands-on projects
 
+#### 🔒 Private Repositories
+
+To protect my intellectual property, many of my projects are kept in private repositories. If you're a recruiter or hiring manager and would like to review additional work, please connect with me on [LinkedIn](https://www.linkedin.com/in/brandon-mitchell-a4704178/) and send a message. I'm happy to walk you through my projects and grant access where appropriate.
+
 Every project was built and tested in a live environment. Each README includes screenshots, design decisions, and a troubleshooting log showing how I diagnosed and fixed real issues.
 
 | Project | What it shows | Key services |
@@ -34,7 +38,8 @@ Design documents with requirements, assumptions, migration plans, security and c
 | [gcp-migration-case-study](https://github.com/<your-username>/gcp-migration-case-study) | Hybrid migration and generative AI design for Altostrat Media, one of the official exam case studies |
 | [gcp-regulated-modernization-case-study](https://github.com/Zeusthe4/gcp-regulated-modernization-case-study) | A fictional regional credit union that modernizes around its core banking system, with real-time fraud scoring, AI governance, and an exit plan |
 
-## Google Cloud Skills Boost labs
+## Google Cloud Skills Boost labs 
+#### Public Repositories!
 
 Hands-on challenge labs completed on Google Cloud Skills Boost as part of **Cloud Architecture: Design, Implement, and Manage**.
 
